@@ -1,1318 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Revolutions | History</title>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cold War History Academy</title>
 <style>
-:root {
-  --green: #2f3b2f;
-  --brown: #7a4e2d;
-  --cream: #f4f1ea;
-  --gold: #cda44d;
-  --border: #e2dbcd;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--cream);
-  color: #27302b;
-  font: 16px/1.65 Arial, sans-serif;
-}
-
-header {
-  background: linear-gradient(140deg, #2f3b2f, #55654a);
-  color: white;
-  text-align: center;
-  padding: 86px 20px 58px;
-}
-
-h1 {
-  font-size: clamp(32px, 5vw, 52px);
-  margin: 0;
-}
-
-header p {
-  margin: 6px 0;
-  color: #ede7d5;
-}
-
-h2 {
-  border-left: 6px solid var(--gold);
-  padding-left: 12px;
-  color: var(--green);
-  margin-top: 0;
-}
-
-.back-menu {
-  position: absolute;
-  top: 17px;
-  left: 17px;
-  border-radius: 9px;
-  background: var(--gold);
-  padding: 9px 14px;
-  text-decoration: none;
-  color: #1b261d;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-nav {
-  background: var(--green);
-  padding: 14px;
-  display: flex;
-  gap: 23px;
-  justify-content: center;
-  flex-wrap: wrap;
-  position: sticky;
-  top: 0;
-  z-index: 4;
-}
-
-nav a {
-  color: white;
-  font-weight: bold;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: var(--gold);
-}
-
-main {
-  width: min(1130px, 94%);
-  margin: 30px auto;
-}
-
-section {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  box-shadow: 0 6px 18px #0000000a;
-  padding: 28px;
-  margin: 24px 0;
-  scroll-margin-top: 100px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
-  gap: 16px;
-}
-
-.card {
-  background: #faf8f3;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 20px;
-  border-top: 4px solid var(--gold);
-}
-
-.card h3 {
-  margin: 4px 0 8px;
-  font-size: 19px;
-}
-
-.card p {
-  margin: 8px 0;
-  font-size: 14px;
-}
-
-.tag {
-  color: var(--brown);
-  font-weight: bold;
-  font-size: 12px;
-}
-
-button,
-.btn {
-  display: inline-block;
-  border: 0;
-  border-radius: 9px;
-  background: var(--green);
-  color: white;
-  padding: 11px 16px;
-  font: 600 14px Arial, sans-serif;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-button:hover,
-.btn:hover {
-  background: var(--brown);
-}
-
-button:disabled {
-  cursor: default;
-  opacity: .85;
-}
-
-button:focus-visible,
-input:focus-visible,
-a:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 3px;
-}
-
-.secondary {
-  background: #e6e0d1;
-  color: #263328;
-}
-
-.pill {
-  font-size: 13px;
-  color: #5d5b52;
-}
-
-.panel {
-  border-left: 4px solid var(--gold);
-  background: #f8f4e8;
-  padding: 15px;
-  margin-top: 16px;
-  border-radius: 7px;
-}
-
-.hidden {
-  display: none !important;
-}
-
-.flex {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.quizbox {
-  background: #f9f7f0;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 22px;
-}
-
-.option {
-  display: block;
-  width: 100%;
-  text-align: left;
-  background: white;
-  color: #263328;
-  border: 1px solid #cfc6b5;
-  margin: 9px 0;
-  padding: 13px;
-  line-height: 1.5;
-}
-
-.option:hover {
-  background: #f9eed1;
-}
-
-.option.correct {
-  background: #e1f4e6;
-  border-color: #3b9157;
-}
-
-.option.wrong {
-  background: #fbe0df;
-  border-color: #c35f54;
-}
-
-.timeline {
-  border-left: 3px solid var(--gold);
-  padding-left: 19px;
-}
-
-.timeline div {
-  margin: 16px 0;
-}
-
-.timeline a {
-  color: var(--green);
-}
-
-#search {
-  padding: 12px;
-  border: 1px solid #bdb4a6;
-  border-radius: 8px;
-  font-size: 15px;
-  width: min(100%, 380px);
-}
-
-footer {
-  background: var(--green);
-  color: white;
-  text-align: center;
-  padding: 22px;
-}
-
-footer a {
-  color: var(--gold);
-}
-
-@media (max-width: 600px) {
-  section {
-    padding: 19px;
-  }
-
-  header {
-    padding: 95px 18px 45px;
-  }
-
-  .back-menu {
-    top: 10px;
-    left: 10px;
-  }
-
-  nav {
-    gap: 11px;
-  }
-
-  nav a {
-    font-size: 12px;
-  }
-}
+:root{--navy:#101d33;--green:#3f4a32;--gold:#c2a14d;--paper:#e9e2cd;--ink:#1d2029;--red:#a9342f;--blue:#2f67a6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--paper);font:17px/1.6 Georgia,serif}
+header{padding:48px 5% 24px;border-bottom:4px double var(--gold)}
+h1,h2{color:var(--gold);line-height:1.2;margin:.2em 0}h1{font-size:clamp(2rem,6vw,3.6rem)}
+nav{position:sticky;top:0;z-index:2;background:var(--green);padding:8px 5%;display:flex;gap:18px;flex-wrap:wrap}
+nav a,a{color:var(--paper)}section{padding:36px 5%;scroll-margin-top:50px}
+button,select{font:inherit;padding:6px 12px;background:var(--navy);color:var(--paper);border:1px solid var(--gold);cursor:pointer}
+button:hover,button.on{background:var(--gold);color:var(--ink)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+details,.file{background:var(--paper);color:var(--ink);padding:12px 16px;border-left:6px solid var(--red)}
+summary{cursor:pointer;font-weight:bold}details a{color:var(--blue)}
+.file button{color:var(--ink);background:none;margin:4px 0;display:block;width:100%;text-align:left}
+#map{width:100%;aspect-ratio:2/1;background:#1b3150;border:2px solid var(--gold);touch-action:none}
+#map path{stroke:#101d33;stroke-width:.4;cursor:pointer}
+.key span{margin-right:14px}.key i{display:inline-block;width:12px;height:12px;margin-right:5px}
+input[type=range]{flex:1;min-width:160px}.locked{opacity:.45}
 </style>
 </head>
-
 <body>
-<a class="back-menu" href="https://jujucheung.github.io/">
-  ← Back to Main Menu
-</a>
+<header><h1>Cold War History Academy</h1><p>The archive of a divided world, from Yalta in 1945 to the end of the Soviet Union in 1991.</p></header>
+<nav><a href="#mapS">World map</a><a href="#archive">Archive</a><a href="#people">People</a><a href="#quiz">Challenges</a><a href="#progress">Progress</a></nav>
 
-<header id="top">
-  <h1 id="pageTitle">🌍 Revolutions Around the World</h1>
-  <p>History • Key events • Timelines • GCSE-style quizzes</p>
-  <p id="pageSubtitle">16 significant revolutions and revolutionary movements</p>
-</header>
+<section id="mapS"><h2>The world by year</h2>
+<div class="bar"><button id="play">Play</button><button id="reset">Reset</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><input id="year" type="range" min="1945" max="1991" value="1945" aria-label="Year"><strong id="yl"></strong></div>
+<svg id="map" viewBox="0 0 960 480"></svg>
+<p class="key"><span><i style="background:var(--blue)"></i>Western-aligned</span><span><i style="background:var(--red)"></i>Soviet or communist bloc</span><span><i style="background:#c2a14d"></i>Neutral</span><span><i style="background:#5f8a52"></i>Non-aligned</span><span><i style="background:#8b8f96"></i>Other or changing</span></p>
+<p><small>Simplified: borders are modern ones, and the East Germany and South Vietnam shading is approximate. Alignment does not always mean formal alliance. China is shown outside the Soviet bloc after the 1960 split, though it stayed communist.</small></p>
+<div class="file" id="info">Select a country to read its file.</div></section>
 
-<nav id="navigation"></nav>
+<section id="archive"><h2>Timeline and archive</h2><div class="bar" id="chips"></div><div class="grid" id="events"></div></section>
+<section id="people"><h2>Historical figures</h2><div class="grid" id="figs"></div></section>
+<section id="quiz"><h2>Challenges</h2><div class="bar" id="levels"></div><div class="file" id="q">Choose a quiz level, or put events in order.</div></section>
+<section id="progress"><h2>Your progress</h2><p id="stats"></p><div class="grid" id="badges"></div><p><button id="wipe">Clear my progress</button></p>
+<p><small>Check facts at <a href="https://history.state.gov/milestones">US Office of the Historian</a>, <a href="https://digitalarchive.wilsoncenter.org">Wilson Center Digital Archive</a> and <a href="https://history.nasa.gov">NASA History</a>.</small></p></section>
 
-<main>
-  <!-- MAIN HISTORY PAGE -->
-  <div id="homePage">
-    <section id="about">
-      <h2>About World Revolutions</h2>
-      <p>
-        Revolutions are periods of major political or social change.
-        Some overthrow monarchies, some seek independence, and others
-        transform political and economic systems. They are not always
-        peaceful, and historians often disagree about their causes
-        and consequences.
-      </p>
-      <div class="panel">
-        This is a selection of major historical revolutions and
-        revolutionary movements. Several involved more than one country.
-      </div>
-    </section>
-
-    <section id="topics">
-      <h2>Choose a Revolution</h2>
-      <p>
-        Select a country or movement to open its own page with revision
-        notes, a timeline and a 10-question quiz.
-      </p>
-
-      <input
-        id="search"
-        type="search"
-        aria-label="Search revolutions"
-        placeholder="Search by country or revolution..."
-      >
-
-      <p id="count" class="pill" aria-live="polite"></p>
-      <div class="grid" id="topicCards"></div>
-    </section>
-
-    <section id="worldTimeline">
-      <h2>World Revolutions Timeline</h2>
-      <div id="timelineItems" class="timeline"></div>
-    </section>
-
-    <section id="homeQuiz">
-      <h2>History Quiz</h2>
-      <div class="quizbox">
-        <p>
-          Open a revolution above to take its 10-question quiz.
-          Every answer includes an explanation.
-        </p>
-        <a class="btn" href="#topics">Choose a Revolution</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- INDIVIDUAL REVOLUTION PAGE -->
-  <div id="revolutionPage" class="hidden">
-    <section id="notes">
-      <div class="flex">
-        <h2 id="detailTitle"></h2>
-        <a class="btn secondary all-revolutions" href="#">
-          ← All Revolutions
-        </a>
-      </div>
-
-      <p id="detailSummary"></p>
-      <div class="grid" id="factCards"></div>
-
-      <div class="panel">
-        <strong>Think like a historian:</strong>
-        What changed during this revolution, and what stayed the same?
-        Who benefited, and who lost power?
-      </div>
-
-      <p>
-        <button id="startTopicQuiz">Take 10-Question Quiz →</button>
-      </p>
-    </section>
-
-    <section id="topicTimeline">
-      <h2>Historical Timeline</h2>
-      <div class="timeline" id="detailTimeline"></div>
-    </section>
-
-    <section id="quiz">
-      <h2 id="quizHeading">History Quiz</h2>
-
-      <div class="quizbox">
-        <div id="quizWelcome">
-          <p>
-            Test your knowledge with 10 questions.
-            Choose one answer for each question.
-          </p>
-          <button id="beginQuiz">Start Quiz</button>
-        </div>
-
-        <div id="quizPlay" class="hidden">
-          <div class="flex">
-            <strong id="quizName"></strong>
-            <span id="quizProgress"></span>
-          </div>
-
-          <h3 id="questionText"></h3>
-          <div id="options"></div>
-          <p id="feedback" aria-live="polite"></p>
-
-          <button id="nextBtn" class="hidden">Next question →</button>
-        </div>
-
-        <div id="quizResult" class="hidden" aria-live="polite">
-          <h3>Quiz complete!</h3>
-          <p id="resultText"></p>
-          <p id="achievement"></p>
-
-          <button id="retry">Try again</button>
-          <a class="btn secondary" href="#notes">Back to revision notes</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Explore Another Revolution</h2>
-      <p>Return to the History page to choose another topic.</p>
-      <a class="btn all-revolutions" href="#">← All Revolutions</a>
-    </section>
-  </div>
-
-  <section id="notFound" class="hidden">
-    <h2>Revolution not found</h2>
-    <p>Please return to the History page and choose a revolution.</p>
-    <a class="btn all-revolutions" href="#">← All Revolutions</a>
-  </section>
-</main>
-
-<footer>
-  <p>History • World Revolutions • Educational revision website</p>
-  <a href="https://jujucheung.github.io/">← Main Menu</a>
-  ·
-  <a href="#top">Back to top ↑</a>
-</footer>
-
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
-"use strict";
+const $=id=>document.getElementById(id);
+const make=(tag,html,parent)=>{const e=document.createElement(tag);e.innerHTML=html;parent.append(e);return e};
+let S={ev:[],co:[],levels:[],order:false,best:{}};
+try{S={...S,...JSON.parse(localStorage.getItem('coldwar')||'{}')}}catch(e){}
+const save=()=>{try{localStorage.setItem('coldwar',JSON.stringify(S))}catch(e){}progress()};
+const add=(list,v)=>{if(!S[list].includes(v)){S[list].push(v);save()}};
 
-/*
-Each revolution has:
-- its own URL
-- revision notes
-- a historical timeline
-- 10 quiz questions
+// year, category, title, cause, what happened and why it mattered
+const E=[
+[1945,'Origins','Yalta and Potsdam','The war with Germany was ending.','The Allies planned occupation and borders. Disputes over Poland and Germany deepened mistrust.'],
+[1946,'Origins','Iron Curtain speech','Soviet control was growing in Eastern Europe.','Churchill described a divided Europe, giving the split a lasting name.'],
+[1947,'Origins','Truman Doctrine','Britain could no longer support Greece and Turkey.','The US pledged aid to states resisting communism, a basis of containment.'],
+[1948,'Origins','Marshall Plan','Europe’s economies were badly damaged.','US aid helped rebuild Western Europe. The USSR rejected it and kept its bloc out.'],
+[1948,'Crises','Berlin Blockade and Airlift','Western currency reform in Germany.','The USSR cut land routes to West Berlin. An airlift supplied it until the blockade ended in 1949.'],
+[1949,'Divided World','NATO and two Germanys','Fear of Soviet power after Berlin.','NATO formed, and Germany became two states, West and East.'],
+[1950,'Crises','Korean War','North Korea invaded the South.','UN forces led by the US and later China fought until a 1953 armistice. Korea stayed divided.'],
+[1955,'Divided World','Warsaw Pact','West Germany joined NATO.','The USSR bound its European allies into a military alliance.'],
+[1956,'Crises','Hungarian Uprising','Demands for reform and Soviet withdrawal.','Soviet troops crushed the revolt, showing the limits of change inside the bloc.'],
+[1957,'Space Race','Sputnik 1','Missile and science rivalry.','The first artificial satellite shocked the West. NASA was founded in 1958.'],
+[1961,'Space Race','Gagarin orbits Earth','A race for prestige.','Yuri Gagarin became the first human in space, a major Soviet success.'],
+[1961,'Divided World','Berlin Wall built','Many East Germans were leaving through Berlin.','The East sealed the border. The wall became the symbol of division.'],
+[1961,'Divided World','Non-Aligned Movement','Newer states wanted independence from both blocs.','Leaders meeting in Belgrade launched the movement.'],
+[1962,'Crises','Cuban Missile Crisis','Soviet missiles were placed in Cuba.','After a naval quarantine and talks, the missiles were withdrawn. A US pledge not to invade and a private deal on missiles in Turkey helped.'],
+[1963,'Space Race','Tereshkova flies','Soviet drive for further firsts.','Valentina Tereshkova became the first woman in space.'],
+[1965,'Crises','Vietnam War escalates','The US sought to stop a communist victory.','US combat troops arrived. They left by 1973, and Saigon fell in 1975.'],
+[1968,'Crises','Prague Spring','Czechoslovak reforms under Dubček.','Warsaw Pact forces invaded and reversed the reforms.'],
+[1969,'Space Race','Apollo 11','Kennedy’s 1961 Moon goal.','Armstrong and Aldrin walked on the Moon while Collins orbited.'],
+[1972,'End','Détente and SALT I','Both sides wanted to limit cost and risk.','Arms limits were signed. The Helsinki Accords followed in 1975.'],
+[1975,'Space Race','Apollo–Soyuz','Détente.','American and Soviet craft docked, a symbol of cooperation.'],
+[1979,'Crises','Soviet–Afghan War','Moscow moved to secure a communist government.','A costly war lasted until 1989 and ended détente.'],
+[1985,'End','Glasnost and Perestroika','Soviet economic stagnation.','Gorbachev opened debate and restructured the economy, loosening central control.'],
+[1987,'End','INF Treaty','Improved US–Soviet talks.','A whole class of intermediate-range missiles was to be destroyed.'],
+[1989,'End','Fall of the Berlin Wall','Protests and reform across Eastern Europe.','East Germany opened the border. Communist governments fell across the region.'],
+[1990,'End','German reunification','The collapse of East German rule.','Germany became one state on 3 October.'],
+[1991,'End','Soviet Union dissolves','Nationalist movements, economic crisis and a failed coup.','The USSR ceased to exist in December, ending the Cold War era.']];
 
-The pages use this same HTML file.
-Example:
-History_World_Revolutions.html?revolution=russian
-*/
-
-const REVOLUTIONS = [
-  {
-    id: "english",
-    flag: "🇬🇧",
-    country: "England",
-    title: "English Revolution and Civil Wars",
-    period: "1640–1660",
-    summary:
-      "Conflict between Charles I and Parliament led to civil war, " +
-      "the execution of the king and a period without a monarchy. " +
-      "The monarchy returned in 1660.",
-    facts: {
-      country: "England",
-      leader: "Charles I, parliamentary leaders and Oliver Cromwell",
-      cause: "Disputes over royal power, taxation and religion",
-      start: "Charles I called the Long Parliament in 1640",
-      event: "Charles I was executed in 1649",
-      result: "England became a republic called the Commonwealth",
-      legacy: "The conflict exposed deep divisions over royal and parliamentary power",
-      opponent: "Charles I and the Royalists",
-      turning: "The parliamentary victory at Naseby in 1645",
-      feature: "Civil war followed by the temporary abolition of the monarchy"
-    },
-    timeline: [
-      ["1640", "The Long Parliament met after Charles I needed money."],
-      ["1642", "Civil war began between Royalists and Parliamentarians."],
-      ["1645", "The New Model Army defeated the Royalists at Naseby."],
-      ["1649", "Charles I was executed and the Commonwealth was established."],
-      ["1653", "Oliver Cromwell became Lord Protector."],
-      ["1660", "Charles II returned and the monarchy was restored."]
-    ]
-  },
-  {
-    id: "glorious",
-    flag: "🇬🇧",
-    country: "Britain",
-    title: "Glorious Revolution",
-    period: "1688–1689",
-    summary:
-      "James II lost the throne after William of Orange invaded England. " +
-      "William and Mary accepted the crown, while Parliament placed " +
-      "important limits on royal power.",
-    facts: {
-      country: "England, Scotland and Ireland",
-      leader: "William III and Mary II",
-      cause: "Fears about James II’s Catholicism and use of royal power",
-      start: "William of Orange landed in England in November 1688",
-      event: "James II fled England",
-      result: "William and Mary accepted the English crown in 1689",
-      legacy: "The Bill of Rights strengthened limits on the monarchy",
-      opponent: "James II",
-      turning: "The invitation asking William of Orange to intervene",
-      feature: "A major change in the relationship between Crown and Parliament"
-    },
-    timeline: [
-      ["1685", "James II became king."],
-      ["June 1688", "The birth of James’s son increased fears of a Catholic dynasty."],
-      ["November 1688", "William of Orange landed in England."],
-      ["December 1688", "James II fled to France."],
-      ["1689", "William and Mary accepted the English crown."],
-      ["1689", "The English Bill of Rights limited royal power. Fighting continued in Ireland and Scotland."]
-    ]
-  },
-  {
-    id: "american",
-    flag: "🇺🇸",
-    country: "United States",
-    title: "American Revolution",
-    period: "1775–1783",
-    summary:
-      "Thirteen British colonies fought for independence. " +
-      "The war led to the creation of the United States, although " +
-      "political rights remained unequal and slavery continued.",
-    facts: {
-      country: "The thirteen British colonies in North America",
-      leader: "George Washington and the Continental Congress",
-      cause: "Opposition to British taxation and lack of representation",
-      start: "Fighting at Lexington and Concord in 1775",
-      event: "The Declaration of Independence was adopted in 1776",
-      result: "Britain recognised United States independence in 1783",
-      legacy: "Ideas about rights and representative government influenced other movements",
-      opponent: "British rule under George III",
-      turning: "The British surrender at Yorktown in 1781",
-      feature: "The independence of the thirteen colonies"
-    },
-    timeline: [
-      ["1773", "The Boston Tea Party protested against British policies."],
-      ["1775", "Fighting began at Lexington and Concord."],
-      ["1776", "The Declaration of Independence was adopted."],
-      ["1778", "France formally allied with the Americans."],
-      ["1781", "British forces surrendered at Yorktown."],
-      ["1783", "The Treaty of Paris recognised US independence."]
-    ]
-  },
-  {
-    id: "french",
-    flag: "🇫🇷",
-    country: "France",
-    title: "French Revolution and Napoleon",
-    period: "1789–1815",
-    summary:
-      "Financial crisis, inequality and demands for reform helped bring " +
-      "down the French monarchy. Revolution led to a republic and the " +
-      "Reign of Terror. Napoleon later took power, became emperor and " +
-      "reshaped much of Europe before his defeat.",
-    facts: {
-      country: "France",
-      leader: "Revolutionary leaders including Robespierre, followed by Napoleon Bonaparte",
-      cause: "Government debt, unequal taxation, food shortages and Enlightenment ideas",
-      start: "The storming of the Bastille on 14 July 1789",
-      event: "France abolished the monarchy and became a republic in 1792",
-      result: "The Ancien Régime ended and new political institutions emerged",
-      legacy: "Revolutionary ideas and the Napoleonic Code influenced other countries",
-      opponent: "Louis XVI and the privileges of the Ancien Régime",
-      turning: "Napoleon’s coup in November 1799",
-      feature: "Challenges to inherited privilege, followed by Napoleon’s rise and rule"
-    },
-    timeline: [
-      ["May 1789", "Louis XVI called the Estates-General to address the financial crisis."],
-      ["June 1789", "The National Assembly formed and the Tennis Court Oath followed."],
-      ["14 July 1789", "Crowds stormed the Bastille."],
-      ["August 1789", "The Declaration of the Rights of Man and of the Citizen was adopted."],
-      ["1792", "The monarchy was abolished and France became a republic."],
-      ["1793", "Louis XVI was executed."],
-      ["1793–1794", "The Reign of Terror brought mass arrests and executions."],
-      ["July 1794", "Robespierre was overthrown and executed."],
-      ["1799", "Napoleon seized power in a coup."],
-      ["1804", "Napoleon became emperor and the Civil Code was introduced."],
-      ["1812", "Napoleon’s invasion of Russia ended in disaster."],
-      ["1815", "Napoleon was defeated at Waterloo and exiled to Saint Helena."]
-    ]
-  },
-  {
-    id: "haitian",
-    flag: "🇭🇹",
-    country: "Haiti",
-    title: "Haitian Revolution",
-    period: "1791–1804",
-    summary:
-      "Enslaved people in the French colony of Saint-Domingue rose against " +
-      "slavery and colonial rule. Their struggle led to Haitian independence " +
-      "and the creation of an independent Black-led republic.",
-    facts: {
-      country: "Saint-Domingue, later Haiti",
-      leader: "Toussaint Louverture and Jean-Jacques Dessalines",
-      cause: "Brutal plantation slavery and racial inequality",
-      start: "A major uprising of enslaved people in 1791",
-      event: "Revolutionary forces fought attempts to restore French control",
-      result: "Haiti declared independence in 1804",
-      legacy: "The revolution challenged slavery and European colonialism",
-      opponent: "French colonial rule and the system of slavery",
-      turning: "The defeat of French forces at Vertières in 1803",
-      feature: "A successful revolution by enslaved people that created an independent state"
-    },
-    timeline: [
-      ["1791", "A major uprising of enslaved people began."],
-      ["1794", "The French National Convention abolished slavery in French colonies."],
-      ["1801", "Toussaint Louverture introduced a constitution for Saint-Domingue."],
-      ["1802", "French forces captured Louverture and sent him to France."],
-      ["1803", "Revolutionary forces defeated the French at Vertières."],
-      ["1804", "Dessalines declared Haitian independence."]
-    ]
-  },
-  {
-    id: "mexican-independence",
-    flag: "🇲🇽",
-    country: "Mexico",
-    title: "Mexican War of Independence",
-    period: "1810–1821",
-    summary:
-      "A long struggle against Spanish colonial rule began with Hidalgo’s " +
-      "call for revolt. Different groups joined the struggle, and Mexico " +
-      "became independent in 1821.",
-    facts: {
-      country: "Mexico, then part of New Spain",
-      leader: "Miguel Hidalgo, José María Morelos and later independence leaders",
-      cause: "Colonial inequality and dissatisfaction with Spanish rule",
-      start: "Hidalgo’s Cry of Dolores in September 1810",
-      event: "Independence forces continued fighting after Hidalgo’s execution",
-      result: "Mexico became independent in 1821",
-      legacy: "Mexico began building an independent state amid political instability",
-      opponent: "Spanish colonial authorities",
-      turning: "The Plan of Iguala in 1821",
-      feature: "The end of Spanish colonial rule in Mexico"
-    },
-    timeline: [
-      ["1810", "Hidalgo issued the Cry of Dolores."],
-      ["1811", "Hidalgo was captured and executed."],
-      ["1813", "Morelos supported a declaration of independence."],
-      ["1815", "Morelos was executed, but resistance continued."],
-      ["1821", "The Plan of Iguala united important independence forces."],
-      ["September 1821", "The Army of the Three Guarantees entered Mexico City."]
-    ]
-  },
-  {
-    id: "greek",
-    flag: "🇬🇷",
-    country: "Greece",
-    title: "Greek War of Independence",
-    period: "1821–1829",
-    summary:
-      "Greek revolutionaries fought Ottoman rule. The struggle involved " +
-      "major violence and foreign intervention, and eventually led to " +
-      "international recognition of an independent Greek state.",
-    facts: {
-      country: "Greek lands within the Ottoman Empire",
-      leader: "Theodoros Kolokotronis and other Greek revolutionary leaders",
-      cause: "Greek nationalism and opposition to Ottoman rule",
-      start: "Greek uprisings in 1821",
-      event: "British, French and Russian ships defeated an Ottoman-Egyptian fleet",
-      result: "The war paved the way for an independent Greek state",
-      legacy: "Greek independence encouraged other nationalist movements",
-      opponent: "The Ottoman Empire",
-      turning: "The Battle of Navarino in 1827",
-      feature: "A struggle for Greek national independence"
-    },
-    timeline: [
-      ["1821", "Uprisings against Ottoman rule began."],
-      ["1822", "Greek representatives declared independence."],
-      ["1825", "Egyptian forces intervened in support of the Ottomans."],
-      ["1827", "Britain, France and Russia won the naval Battle of Navarino."],
-      ["1829", "The Treaty of Adrianople helped clear the way for a settlement."],
-      ["1830", "The London Protocol recognised Greece as an independent state."]
-    ]
-  },
-  {
-    id: "1848",
-    flag: "🇪🇺",
-    country: "Europe",
-    title: "Revolutions of 1848",
-    period: "1848–1849",
-    summary:
-      "Revolutions spread across several European states. Protesters " +
-      "demanded constitutional government, national unity and social reform. " +
-      "Most movements were defeated, but their demands influenced later politics.",
-    facts: {
-      country: "France, the German states, the Habsburg lands and other European areas",
-      leader: "Liberal reformers, nationalists, workers and other revolutionary groups",
-      cause: "Economic hardship and demands for political and national reform",
-      start: "Uprisings in 1848, including the February Revolution in France",
-      event: "The Frankfurt Parliament attempted to create a united constitutional Germany",
-      result: "Most revolutionary movements were defeated by 1849",
-      legacy: "Demands for national unity and constitutional government continued",
-      opponent: "Conservative monarchies and established political elites",
-      turning: "The restoration of conservative control during 1848–1849",
-      feature: "A connected wave of revolutions across Europe"
-    },
-    timeline: [
-      ["January 1848", "An uprising began in Sicily."],
-      ["February 1848", "Louis Philippe fell and France declared a Second Republic."],
-      ["March 1848", "Revolutions spread in Vienna, Berlin and other cities."],
-      ["May 1848", "The Frankfurt Parliament assembled."],
-      ["Late 1848", "Conservative forces regained control in several states."],
-      ["1849", "Most remaining revolutionary movements were defeated."]
-    ]
-  },
-  {
-    id: "xinhai",
-    flag: "🇨🇳",
-    country: "China",
-    title: "Xinhai Revolution",
-    period: "1911–1912",
-    summary:
-      "The Xinhai Revolution brought down the Qing dynasty and led to the " +
-      "Republic of China. The end of imperial government did not immediately " +
-      "bring political stability.",
-    facts: {
-      country: "China under the Qing dynasty",
-      leader: "Sun Yat-sen and revolutionary republican groups",
-      cause: "Anger at Qing weakness, reform failures and foreign pressure",
-      start: "The Wuchang Uprising in October 1911",
-      event: "Several provinces declared their separation from Qing rule",
-      result: "The Qing emperor abdicated and a republic replaced the dynasty",
-      legacy: "Imperial rule ended, but political division and instability continued",
-      opponent: "The Qing dynasty",
-      turning: "The abdication of Puyi in February 1912",
-      feature: "The end of China’s imperial monarchy"
-    },
-    timeline: [
-      ["October 1911", "The Wuchang Uprising began."],
-      ["Late 1911", "Revolution spread as provinces broke with Qing rule."],
-      ["January 1912", "Sun Yat-sen became provisional president in Nanjing."],
-      ["February 1912", "Puyi abdicated, ending the Qing dynasty."],
-      ["March 1912", "Yuan Shikai became provisional president."],
-      ["After 1912", "The new republic faced serious struggles over power."]
-    ]
-  },
-  {
-    id: "mexican",
-    flag: "🇲🇽",
-    country: "Mexico",
-    title: "Mexican Revolution",
-    period: "1910–1920",
-    summary:
-      "Opposition to Porfirio Díaz’s long rule developed into a complex " +
-      "revolution. Rival groups fought over government, land and social " +
-      "reform. The Constitution of 1917 became an important outcome.",
-    facts: {
-      country: "Mexico",
-      leader: "Francisco Madero, Emiliano Zapata, Pancho Villa and other leaders",
-      cause: "Dictatorship, land inequality and demands for political reform",
-      start: "Madero called for revolt against Díaz in 1910",
-      event: "Díaz resigned and left Mexico in 1911",
-      result: "The old dictatorship fell, but revolutionary factions continued fighting",
-      legacy: "The Constitution of 1917 established important land and labour provisions",
-      opponent: "Porfirio Díaz’s regime and later rival governments",
-      turning: "Zapata’s Plan of Ayala demanding land reform",
-      feature: "A social and political struggle over power and land"
-    },
-    timeline: [
-      ["1910", "Madero challenged Díaz and called for revolt."],
-      ["1911", "Díaz resigned. Zapata issued the Plan of Ayala."],
-      ["1913", "Madero was overthrown and murdered after a military coup."],
-      ["1914", "Huerta fell, but revolutionary forces remained divided."],
-      ["1917", "A new constitution included land and labour reforms."],
-      ["1920", "A change of government marked a conventional endpoint of the revolution."]
-    ]
-  },
-  {
-    id: "russian",
-    flag: "🇷🇺",
-    country: "Russia",
-    title: "Russian Revolution",
-    period: "1917",
-    summary:
-      "Russia experienced two revolutions in 1917. The February Revolution " +
-      "ended tsarist rule. The Provisional Government then struggled with " +
-      "war and unrest. In October, Lenin’s Bolsheviks seized power. " +
-      "Civil war followed, and the Soviet Union was formed in 1922.",
-    facts: {
-      country: "Russia",
-      leader: "Vladimir Lenin and the Bolsheviks",
-      cause: "First World War losses, food shortages and anger at autocratic rule",
-      start: "The February Revolution led to Nicholas II’s abdication",
-      event: "The Bolsheviks overthrew the Provisional Government in October",
-      result: "The Bolsheviks formed a new government",
-      legacy: "Bolshevik victory in the civil war led to a communist state and the Soviet Union",
-      opponent: "Tsar Nicholas II, then the Provisional Government",
-      turning: "The Bolshevik seizure of key positions in Petrograd",
-      feature: "The fall of tsarism and the Bolshevik takeover"
-    },
-    timeline: [
-      ["1905", "Revolution forced Nicholas II to promise reforms and a Duma."],
-      ["1914", "Russia entered the First World War."],
-      ["February 1917", "Strikes, protests and army mutinies broke out in Petrograd."],
-      ["March 1917", "Nicholas II abdicated. A Provisional Government took office."],
-      ["April 1917", "Lenin returned and called for an end to support for the Provisional Government."],
-      ["October 1917", "The Bolsheviks seized power in Petrograd."],
-      ["March 1918", "The Treaty of Brest-Litovsk took Russia out of the war."],
-      ["1918–1921", "The main phase of the civil war brought widespread violence and hardship."],
-      ["1922", "The Union of Soviet Socialist Republics was established."]
-    ],
-    extra:
-      "The February and October Revolutions are named using the Julian " +
-      "calendar then used in Russia. Their main events occurred in March " +
-      "and November in the Gregorian calendar."
-  },
-  {
-    id: "chinese",
-    flag: "🇨🇳",
-    country: "China",
-    title: "Chinese Communist Revolution",
-    period: "1946–1949",
-    summary:
-      "The final major phase of the Chinese Civil War ended with a Communist " +
-      "victory on the mainland. Mao Zedong proclaimed the People’s Republic " +
-      "of China in 1949, while the Nationalist government retreated to Taiwan.",
-    facts: {
-      country: "China",
-      leader: "Mao Zedong and the Chinese Communist Party",
-      cause: "Long-running political conflict, social inequality and renewed civil war",
-      start: "Full-scale civil war resumed after the defeat of Japan",
-      event: "Communist armies won major campaigns against Nationalist forces",
-      result: "The People’s Republic of China was proclaimed in 1949",
-      legacy: "Communist rule transformed mainland China’s political and social systems",
-      opponent: "Chiang Kai-shek and the Nationalists",
-      turning: "Major Communist military victories in 1948–1949",
-      feature: "The establishment of the People’s Republic of China"
-    },
-    timeline: [
-      ["1945", "Japan’s defeat ended the Second World War in China."],
-      ["1946", "Full-scale fighting between Communists and Nationalists resumed."],
-      ["1948–1949", "Communist victories weakened the Nationalist armies."],
-      ["April 1949", "Communist forces captured Nanjing."],
-      ["1 October 1949", "Mao proclaimed the People’s Republic of China."],
-      ["1949", "The Nationalist government retreated to Taiwan."]
-    ]
-  },
-  {
-    id: "cuban",
-    flag: "🇨🇺",
-    country: "Cuba",
-    title: "Cuban Revolution",
-    period: "1953–1959",
-    summary:
-      "Revolutionaries led by Fidel Castro fought against Batista’s " +
-      "dictatorship. After Batista fled in 1959, the new government " +
-      "introduced sweeping changes and later declared a socialist direction.",
-    facts: {
-      country: "Cuba",
-      leader: "Fidel Castro, Raúl Castro and Che Guevara",
-      cause: "Opposition to Batista’s dictatorship and social inequality",
-      start: "The attack on the Moncada Barracks in 1953",
-      event: "Rebels fought a guerrilla campaign from the Sierra Maestra",
-      result: "Batista fled and the revolutionary movement took power in 1959",
-      legacy: "Cuba developed a socialist state and relations with the United States deteriorated",
-      opponent: "Fulgencio Batista",
-      turning: "Rebel victories in late 1958, including Santa Clara",
-      feature: "The overthrow of Batista’s dictatorship"
-    },
-    timeline: [
-      ["1953", "Castro’s attack on the Moncada Barracks failed."],
-      ["1955", "Castro was released from prison and later went to Mexico."],
-      ["1956", "Revolutionaries returned to Cuba aboard the Granma."],
-      ["1957–1958", "Guerrilla warfare and urban opposition weakened Batista."],
-      ["January 1959", "Batista fled Cuba and revolutionary forces took control."],
-      ["1961", "Castro declared the socialist character of the revolution."]
-    ]
-  },
-  {
-    id: "carnation",
-    flag: "🇵🇹",
-    country: "Portugal",
-    title: "Carnation Revolution",
-    period: "1974",
-    summary:
-      "A military uprising ended Portugal’s Estado Novo dictatorship. " +
-      "Civilian support helped the revolution succeed, opening a period " +
-      "of political change, democratisation and decolonisation.",
-    facts: {
-      country: "Portugal",
-      leader: "The Armed Forces Movement",
-      cause: "Opposition to dictatorship and costly colonial wars",
-      start: "Military officers launched an uprising on 25 April 1974",
-      event: "The Estado Novo dictatorship collapsed",
-      result: "A transition towards democratic government began",
-      legacy: "Democracy developed and decolonisation accelerated",
-      opponent: "Marcelo Caetano and the Estado Novo regime",
-      turning: "Military units and civilians joined the movement on 25 April",
-      feature: "Carnations became a symbol of a largely peaceful revolution"
-    },
-    timeline: [
-      ["Before 1974", "Colonial wars increased discontent within the armed forces."],
-      ["25 April 1974", "The Armed Forces Movement launched its uprising."],
-      ["25 April 1974", "Caetano surrendered and the dictatorship fell."],
-      ["1974–1975", "Portugal experienced intense political and social change."],
-      ["1975", "Elections were held for a Constituent Assembly."],
-      ["1976", "A new democratic constitution came into force."]
-    ]
-  },
-  {
-    id: "iranian",
-    flag: "🇮🇷",
-    country: "Iran",
-    title: "Iranian Revolution",
-    period: "1978–1979",
-    summary:
-      "Mass demonstrations and strikes undermined the Shah’s monarchy. " +
-      "Different opposition groups participated, but Khomeini and his " +
-      "supporters came to dominate the new Islamic Republic.",
-    facts: {
-      country: "Iran",
-      leader: "Ruhollah Khomeini and a broad range of opposition groups",
-      cause: "Opposition to the Shah’s authoritarian rule, repression and social policies",
-      start: "Mass demonstrations grew during 1978",
-      event: "The Shah left Iran in January 1979",
-      result: "The monarchy collapsed and an Islamic Republic was established",
-      legacy: "Iran’s political system and foreign relations changed profoundly",
-      opponent: "Shah Mohammad Reza Pahlavi",
-      turning: "Khomeini’s return to Iran in February 1979",
-      feature: "The replacement of the monarchy with an Islamic Republic"
-    },
-    timeline: [
-      ["1978", "Protests and strikes spread across Iran."],
-      ["September 1978", "Security forces killed protesters on Black Friday."],
-      ["January 1979", "The Shah left Iran."],
-      ["1 February 1979", "Khomeini returned from exile."],
-      ["11 February 1979", "The monarchy’s remaining authority collapsed."],
-      ["April 1979", "The Islamic Republic was proclaimed following a referendum."]
-    ]
-  },
-  {
-    id: "velvet",
-    flag: "🇨🇿",
-    country: "Czechoslovakia",
-    title: "Velvet Revolution",
-    period: "1989",
-    summary:
-      "Student demonstrations developed into mass protests against " +
-      "one-party communist rule. The largely peaceful movement helped " +
-      "bring political change and made Václav Havel president.",
-    facts: {
-      country: "Czechoslovakia",
-      leader: "Václav Havel, Civic Forum and Public Against Violence",
-      cause: "Opposition to one-party communist rule and restrictions on freedom",
-      start: "Police repression of a student demonstration in November 1989",
-      event: "Mass demonstrations and a general strike increased pressure for change",
-      result: "The Communist Party lost its constitutional leading role",
-      legacy: "The country moved towards multiparty democracy",
-      opponent: "The Communist Party leadership",
-      turning: "The nationwide general strike on 27 November 1989",
-      feature: "A largely peaceful end to communist one-party rule"
-    },
-    timeline: [
-      ["17 November 1989", "Police attacked a student demonstration in Prague."],
-      ["19 November 1989", "Civic Forum was formed."],
-      ["November 1989", "Mass demonstrations spread."],
-      ["27 November 1989", "A nationwide general strike took place."],
-      ["29 November 1989", "The Communist Party’s constitutional leading role was removed."],
-      ["29 December 1989", "Václav Havel was elected president."]
-    ]
-  }
-];
-
-const FACT_FIELDS = [
-  ["country", "Country or region"],
-  ["leader", "Key people and groups"],
-  ["cause", "Major cause"],
-  ["start", "Early event"],
-  ["event", "Major development"],
-  ["result", "Political result"],
-  ["legacy", "Long-term consequence"],
-  ["opponent", "Who was challenged?"],
-  ["turning", "Turning point"],
-  ["feature", "Historical significance"]
-];
-
-const QUESTION_FIELDS = [
-  ["country", "Where did this revolution or movement take place?"],
-  ["leader", "Which people or groups were associated with it?"],
-  ["cause", "Which was a major cause?"],
-  ["start", "Which event belonged to its early stages?"],
-  ["event", "Which major development occurred?"],
-  ["result", "Which was an important political result?"],
-  ["legacy", "Which was a longer-term consequence?"],
-  ["opponent", "Who or what did revolutionaries challenge?"],
-  ["turning", "Which was a turning point?"],
-  ["feature", "What is this revolution especially remembered for?"]
-];
-
-const el = id => document.getElementById(id);
-
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, character => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  }[character]));
+function events(cat){
+ $('events').innerHTML='';
+ E.forEach((e,i)=>{if(cat!='All'&&e[1]!=cat)return;
+  const d=make('details',`<summary>${e[0]}: ${e[2]}</summary><p><b>Cause:</b> ${e[3]}</p><p><b>Outcome and significance:</b> ${e[4]}</p>`,$('events'));
+  const b=make('button','Show this year on the map',d);b.style.color='var(--ink)';b.style.background='none';
+  b.onclick=()=>{setYear(e[0]);$('mapS').scrollIntoView()};
+  d.ontoggle=()=>d.open&&add('ev',i);});
 }
+['All','Origins','Divided World','Crises','Space Race','End'].forEach(c=>{const b=make('button',c,$('chips'));b.onclick=()=>{[...$('chips').children].forEach(x=>x.classList.toggle('on',x==b));events(c)}});
+events('All');$('chips').firstChild.className='on';
 
-// Keep the current filename so renaming the HTML file does not break links.
-const historyURL = new URL(window.location.href);
-historyURL.search = "";
-historyURL.hash = "";
+[['Joseph Stalin','Soviet leader to 1953','Ruled through terror and led the USSR through the Second World War. His grip on Eastern Europe shaped the early Cold War.'],
+['Harry Truman','US President 1945–53','Adopted containment, backed the Marshall Plan and NATO, and led the US into Korea.'],
+['Nikita Khrushchev','Soviet leader 1953–64','Denounced Stalin, crushed Hungary and faced Kennedy over Cuba.'],
+['John F. Kennedy','US President 1961–63','Managed the Cuban Missile Crisis and set the Moon goal. Assassinated in 1963.'],
+['Richard Nixon','US President 1969–74','Visited China and Moscow in 1972, advancing détente. Resigned over Watergate.'],
+['Leonid Brezhnev','Soviet leader 1964–82','Oversaw détente, the invasion of Czechoslovakia and the Afghan war.'],
+['Ronald Reagan','US President 1981–89','Built up US forces, then negotiated arms cuts with Gorbachev.'],
+['Mikhail Gorbachev','Soviet leader 1985–91','His reforms and refusal to use force to hold Eastern Europe helped end the Cold War.'],
+['Margaret Thatcher','UK Prime Minister 1979–90','A firm ally of Reagan who also judged early that the West could do business with Gorbachev.']]
+.forEach(p=>make('details',`<summary>${p[0]}</summary><p>${p[1]}. ${p[2]}</p>`,$('figs')));
 
-function topicURL(id) {
-  const url = new URL(historyURL.href);
-  url.searchParams.set("revolution", id);
-  return url.href;
+// first option is correct
+const Q={Easy:[['Which wall divided a city from 1961?','Berlin Wall','Hadrian’s Wall','Western Wall'],['Who was first in space?','Yuri Gagarin','Neil Armstrong','John Glenn'],['Which alliance did the US lead?','NATO','Warsaw Pact','Comintern']],
+Medium:[['What did the Marshall Plan mainly provide?','Economic aid','Nuclear weapons','Colonies'],['When was the Warsaw Pact formed?','1955','1949','1961'],['Where were Soviet missiles found in 1962?','Cuba','Austria','Vietnam']],
+Difficult:[['Where did Churchill give the Iron Curtain speech?','Fulton, Missouri','London','Potsdam'],['Who led the Prague Spring?','Alexander Dubček','Imre Nagy','Josip Tito'],['What does glasnost mean?','Openness','Restructuring','Containment']],
+Expert:[['Which treaty removed intermediate-range missiles?','INF Treaty','SALT I','Helsinki Accords'],['Where was the Non-Aligned Movement’s first summit?','Belgrade','Bandung','Cairo'],['Which pact did Austria’s 1955 neutrality accompany?','Austrian State Treaty','Treaty of Rome','Baghdad Pact']]};
+const shuffle=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+function quiz(level,n=0,score=0){
+ const box=$('q'),q=Q[level][n];
+ if(!q){S.best[level]=Math.max(S.best[level]||0,score);if(score>=2)add('levels',level);save();box.innerHTML=`${level}: you scored ${score} of 3.`;return}
+ box.innerHTML=`<p><b>${q[0]}</b></p>`;
+ shuffle(q.slice(1)).forEach(o=>{const b=make('button',o,box);b.onclick=()=>{
+  const ok=o==q[1];box.innerHTML=`<p>${ok?'Correct.':'Not quite. The answer is '+q[1]+'.'}</p>`;
+  make('button','Continue',box).onclick=()=>quiz(level,n+1,score+ok)}});
 }
-
-function allTopicsURL() {
-  const url = new URL(historyURL.href);
-  url.hash = "topics";
-  return url.href;
+function ordering(){
+ const pick=[];shuffle(E).forEach(e=>{if(pick.length<4&&!pick.some(p=>p[0]==e[0]))pick.push(e)});
+ const right=[...pick].sort((a,b)=>a[0]-b[0]);let n=0;
+ $('q').innerHTML='<p><b>Select these events from earliest to latest.</b></p><p id="msg"></p>';
+ pick.forEach(e=>{const b=make('button',e[2],$('q'));b.onclick=()=>{
+  if(e!=right[n]){$('msg').textContent='An earlier event is still left. Try another.';return}
+  b.disabled=true;b.innerHTML=`${++n}. ${e[2]} (${e[0]})`;$('msg').textContent=n==4?'All in order.':'Correct.';
+  if(n==4){S.order=true;save()}}});
 }
+Object.keys(Q).forEach(l=>make('button',l,$('levels')).onclick=()=>quiz(l));
+make('button','Order the events',$('levels')).onclick=ordering;
 
-document.querySelectorAll(".all-revolutions").forEach(link => {
-  link.href = allTopicsURL();
-});
-
-function drawCards() {
-  const query = el("search").value.trim().toLowerCase();
-
-  const matches = REVOLUTIONS.filter(revolution =>
-    `${revolution.country} ${revolution.title}`
-      .toLowerCase()
-      .includes(query)
-  );
-
-  el("count").textContent =
-    `${matches.length} of ${REVOLUTIONS.length} revolutions`;
-
-  el("topicCards").innerHTML = matches.map(revolution => `
-    <article class="card">
-      <div style="font-size:30px" aria-hidden="true">
-        ${revolution.flag}
-      </div>
-
-      <span class="tag">
-        ${escapeHTML(revolution.country)} ·
-        ${escapeHTML(revolution.period)}
-      </span>
-
-      <h3>${escapeHTML(revolution.title)}</h3>
-      <p>${escapeHTML(revolution.summary)}</p>
-
-      <a class="btn" href="${escapeHTML(topicURL(revolution.id))}">
-        Read &amp; quiz →
-      </a>
-    </article>
-  `).join("") || "<p>No matching revolutions.</p>";
+function progress(){
+ $('stats').textContent=`${S.ev.length} of ${E.length} events read. Best scores: ${Object.entries(S.best).map(([k,v])=>k+' '+v+'/3').join(', ')||'none yet'}.`;
+ $('badges').innerHTML='';
+ [['Timeline Master','Read 15 timeline events',S.ev.length>=15],
+ ['Cold War Historian','Pass all four quiz levels (2 of 3 or better)',S.levels.length==4],
+ ['Cold War Expert','Score 3 of 3 on Expert',S.best.Expert==3],
+ ['Space Pioneer','Read every Space Race event',E.every((e,i)=>e[1]!='Space Race'||S.ev.includes(i))],
+ ['Global Strategist','Open 8 country files on the map',S.co.length>=8],
+ ['Historical Detective','Complete an ordering challenge',S.order]]
+ .forEach(([n,r,got])=>make('div',`<b>${got?'★ ':''}${n}</b><br>${r}. ${got?'Unlocked':'Locked'}`,$('badges')).className='file'+(got?'':' locked'));
 }
+$('wipe').onclick=()=>{try{localStorage.removeItem('coldwar')}catch(e){}S={ev:[],co:[],levels:[],order:false,best:{}};progress()};
+progress();
 
-function showHomePage() {
-  document.title = "World Revolutions | History";
+// alignment: [code, from, to]; codes w,r,n,a
+const A={};
+const set=(names,c,from=1945,to=1991)=>names.split(',').forEach(n=>(A[n]=A[n]||[]).push([c,from,to]));
+set('United States of America,Canada','w');set('United Kingdom','w',1947);
+set('France,Italy,Belgium,Netherlands,Luxembourg,Denmark,Norway,Iceland,Portugal','w',1949);
+set('Greece,Turkey','w',1947);set('Germany','w',1949);set('Spain','w',1982);
+set('Japan','w',1951);set('Australia,New Zealand,Philippines','w',1951);set('South Korea','w',1948);
+set('Taiwan','w',1954,1979);set('Pakistan','w',1954,1972);set('Thailand','w',1954);set('Iran','w',1955,1978);
+set('Russia,Ukraine,Belarus,Estonia,Latvia,Lithuania,Moldova,Georgia,Armenia,Azerbaijan,Kazakhstan,Uzbekistan,Turkmenistan,Kyrgyzstan,Tajikistan','r',1945,1990);
+set('Poland,Romania,Bulgaria,Mongolia','r',1945,1989);set('Hungary','r',1947,1989);set('Czechia,Slovakia','r',1948,1989);
+set('Albania','r',1946,1960);set('North Korea','r',1948);set('China','r',1949,1960);set('Vietnam','r',1954);set('Cuba','r',1961);set('Laos','r',1975);set('Afghanistan','r',1978,1989);set('Ethiopia','r',1977);set('Angola,Mozambique','r',1975,1990);
+set('Sweden,Switzerland,Ireland,Finland','n');set('Austria','n',1955);
+set('Serbia,Croatia,Slovenia,Bosnia and Herz.,Montenegro,Macedonia,Kosovo','a',1948);
+set('India,Indonesia,Egypt','a',1955);set('Ghana,Sri Lanka','a',1961);set('Algeria','a',1962);set('Iran,Pakistan','a',1979);
+const code=(n,y)=>((A[n]||[]).find(r=>y>=r[1]&&y<=r[2])||['o'])[0];
+const colour={w:'#2f67a6',r:'#a9342f',n:'#c2a14d',a:'#5f8a52',o:'#8b8f96'};
+const label={w:'Western-aligned',r:'Soviet or communist bloc',n:'Neutral',a:'Non-aligned',o:'Other, occupied, colonial or changing'};
+let redraw=()=>{},selected=null,timer=null;
+function setYear(y){$('year').value=y;$('yl').textContent=y;redraw()}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play'}
+$('year').oninput=e=>setYear(+e.target.value);
+$('play').onclick=()=>{if(timer)return stop();if($('year').value==1991)setYear(1945);$('play').textContent='Pause';timer=setInterval(()=>{const y=+$('year').value+1;setYear(y);if(y>=1991)stop()},700)};
+setYear(1945);
 
-  el("homePage").classList.remove("hidden");
-  el("revolutionPage").classList.add("hidden");
-
-  el("navigation").innerHTML = `
-    <a href="#about">About</a>
-    <a href="#topics">Revolutions</a>
-    <a href="#worldTimeline">Timeline</a>
-    <a href="#homeQuiz">Quiz</a>
-    <a href="https://jujucheung.github.io/">Main Menu</a>
-  `;
-
-  drawCards();
-
-  el("timelineItems").innerHTML = REVOLUTIONS
-    .slice()
-    .sort((a, b) =>
-      Number(a.period.match(/\d{4}/)[0]) -
-      Number(b.period.match(/\d{4}/)[0])
-    )
-    .map(revolution => `
-      <div>
-        <b>
-          ${escapeHTML(revolution.period)} ·
-          ${revolution.flag}
-          <a href="${escapeHTML(topicURL(revolution.id))}">
-            ${escapeHTML(revolution.title)}
-          </a>
-        </b>
-        <br>
-        ${escapeHTML(revolution.facts.result)}
-      </div>
-    `).join("");
+async function drawMap(){
+ const world=await d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json');
+ const land=topojson.feature(world,world.objects.countries).features;
+ const proj=d3.geoNaturalEarth1().fitSize([960,480],{type:'Sphere'}),path=d3.geoPath(proj);
+ const svg=d3.select('#map'),g=svg.append('g');
+ const zoom=d3.zoom().scaleExtent([1,12]).translateExtent([[0,0],[960,480]]).on('zoom',e=>g.attr('transform',e.transform));
+ svg.call(zoom);
+ const shapes=g.selectAll('path').data(land).join('path').attr('d',path).on('click',(e,d)=>{selected=d.properties.name;add('co',selected);redraw()});
+ shapes.append('title').text(d=>d.properties.name);
+ const poly=pts=>'M'+pts.map(p=>proj(p)).join('L')+'Z';
+ const east=g.append('path').attr('d',poly([[11,54],[14.2,53.9],[14.6,52],[15,51],[12.2,50.3],[10,50.6],[10.6,52],[11,54]])).attr('fill',colour.r).style('pointer-events','none');
+ const south=g.append('path').attr('d',poly([[106.6,17],[108,16.3],[109.3,13],[109,11.4],[106.7,10],[105,8.7],[104.6,10.4],[106,11.3],[107.5,12.5],[106.6,17]])).attr('fill',colour.w).style('pointer-events','none');
+ redraw=()=>{const y=+$('year').value;
+  shapes.attr('fill',d=>colour[code(d.properties.name,y)]);
+  east.attr('display',y>=1949&&y<=1989?null:'none');south.attr('display',y>=1954&&y<=1974?null:'none');
+  if(selected){const hist=(A[selected]||[]).map(r=>`${r[1]}–${r[2]}: ${label[r[0]]}`).join('; ');
+   $('info').innerHTML=`<b>${selected}, ${y}</b><br>${label[code(selected,y)]}.<br>${hist||'No bloc alignment is recorded in this simplified map.'}`}};
+ $('zin').onclick=()=>svg.call(zoom.scaleBy,1.5);$('zout').onclick=()=>svg.call(zoom.scaleBy,1/1.5);
+ $('reset').onclick=()=>{stop();svg.call(zoom.transform,d3.zoomIdentity);selected=null;$('info').textContent='Select a country to read its file.';setYear(1945)};
+ redraw();
 }
-
-let currentRevolution = null;
-let quizQuestions = [];
-let questionIndex = 0;
-let score = 0;
-let answered = false;
-
-function showRevolutionPage(revolution) {
-  currentRevolution = revolution;
-
-  document.title = `${revolution.title} | History`;
-
-  el("homePage").classList.add("hidden");
-  el("revolutionPage").classList.remove("hidden");
-
-  el("pageTitle").textContent =
-    `${revolution.flag} ${revolution.title}`;
-
-  el("pageSubtitle").textContent =
-    `${revolution.country} • ${revolution.period}`;
-
-  el("navigation").innerHTML = `
-    <a href="${escapeHTML(allTopicsURL())}">All Revolutions</a>
-    <a href="#notes">Revision Notes</a>
-    <a href="#topicTimeline">Timeline</a>
-    <a href="#quiz">Quiz</a>
-    <a href="https://jujucheung.github.io/">Main Menu</a>
-  `;
-
-  el("detailTitle").textContent = revolution.title;
-  el("detailSummary").textContent = revolution.summary;
-  el("quizHeading").textContent = `${revolution.title} Quiz`;
-
-  el("factCards").innerHTML = FACT_FIELDS.map(([key, label]) => `
-    <article class="card">
-      <span class="tag">${escapeHTML(label)}</span>
-      <p>${escapeHTML(revolution.facts[key])}</p>
-    </article>
-  `).join("");
-
-  el("detailTimeline").innerHTML = revolution.timeline
-    .map(([date, description]) => `
-      <div>
-        <b>${escapeHTML(date)}</b><br>
-        ${escapeHTML(description)}
-      </div>
-    `).join("");
-
-  if (revolution.extra) {
-    el("detailTimeline").insertAdjacentHTML("afterend", `
-      <div class="panel">${escapeHTML(revolution.extra)}</div>
-    `);
-  }
-}
-
-function shuffle(items) {
-  const result = items.slice();
-
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-
-  return result;
-}
-
-function buildQuestions(revolution) {
-  return QUESTION_FIELDS.map(([key, question]) => {
-    const correct = revolution.facts[key];
-
-    const wrongAnswers = [...new Set(
-      REVOLUTIONS
-        .filter(item => item.id !== revolution.id)
-        .map(item => item.facts[key])
-        .filter(answer => answer !== correct)
-    )];
-
-    return {
-      question,
-      correct,
-      options: shuffle([
-        correct,
-        ...shuffle(wrongAnswers).slice(0, 3)
-      ])
-    };
-  });
-}
-
-function startQuiz() {
-  if (!currentRevolution) return;
-
-  questionIndex = 0;
-  score = 0;
-  quizQuestions = buildQuestions(currentRevolution);
-
-  el("quizWelcome").classList.add("hidden");
-  el("quizResult").classList.add("hidden");
-  el("quizPlay").classList.remove("hidden");
-
-  el("quizName").textContent = currentRevolution.title;
-
-  renderQuestion();
-  el("quiz").scrollIntoView({ behavior: "smooth" });
-}
-
-function renderQuestion() {
-  answered = false;
-
-  const question = quizQuestions[questionIndex];
-
-  el("quizProgress").textContent =
-    `Question ${questionIndex + 1}/10 · Score ${score}`;
-
-  el("questionText").textContent = question.question;
-  el("feedback").textContent = "";
-  el("nextBtn").classList.add("hidden");
-
-  el("options").innerHTML = question.options.map((option, index) => `
-    <button class="option" data-option="${index}">
-      ${String.fromCharCode(65 + index)}.
-      ${escapeHTML(option)}
-    </button>
-  `).join("");
-}
-
-function chooseOption(index) {
-  if (answered) return;
-
-  const question = quizQuestions[questionIndex];
-
-  if (!question || !question.options[index]) return;
-
-  answered = true;
-
-  const isCorrect = question.options[index] === question.correct;
-
-  if (isCorrect) score++;
-
-  el("options").querySelectorAll("[data-option]").forEach(button => {
-    const optionIndex = Number(button.dataset.option);
-    button.disabled = true;
-
-    if (question.options[optionIndex] === question.correct) {
-      button.classList.add("correct");
-    } else if (optionIndex === index) {
-      button.classList.add("wrong");
-    }
-  });
-
-  el("feedback").textContent =
-    `${isCorrect ? "✓ Correct!" : "✗ Not quite."} ` +
-    `Answer: ${question.correct}.`;
-
-  el("quizProgress").textContent =
-    `Question ${questionIndex + 1}/10 · Score ${score}`;
-
-  el("nextBtn").textContent =
-    questionIndex === quizQuestions.length - 1
-      ? "See results →"
-      : "Next question →";
-
-  el("nextBtn").classList.remove("hidden");
-}
-
-function nextQuestion() {
-  if (!answered) return;
-
-  questionIndex++;
-
-  if (questionIndex < quizQuestions.length) {
-    renderQuestion();
-    return;
-  }
-
-  el("quizPlay").classList.add("hidden");
-  el("quizResult").classList.remove("hidden");
-
-  el("resultText").textContent =
-    `You scored ${score}/10 in ${currentRevolution.title}.`;
-
-  el("achievement").textContent =
-    score === 10
-      ? "🏆 Perfect Score Achievement: History Master!"
-      : score >= 7
-        ? "Great work — keep revising!"
-        : "Review the notes and try again.";
-}
-
-el("search").addEventListener("input", drawCards);
-el("startTopicQuiz").addEventListener("click", startQuiz);
-el("beginQuiz").addEventListener("click", startQuiz);
-el("retry").addEventListener("click", startQuiz);
-el("nextBtn").addEventListener("click", nextQuestion);
-
-el("options").addEventListener("click", event => {
-  const button = event.target.closest("[data-option]");
-  if (button) chooseOption(Number(button.dataset.option));
-});
-
-const selectedId = new URLSearchParams(window.location.search)
-  .get("revolution");
-
-if (selectedId) {
-  const revolution = REVOLUTIONS.find(item => item.id === selectedId);
-
-  if (revolution) {
-    showRevolutionPage(revolution);
-  } else {
-    el("homePage").classList.add("hidden");
-    el("notFound").classList.remove("hidden");
-    el("pageTitle").textContent = "Revolution not found";
-    el("pageSubtitle").textContent = "Choose a topic from the History page";
-    el("navigation").innerHTML = `
-      <a href="${escapeHTML(allTopicsURL())}">All Revolutions</a>
-      <a href="https://jujucheung.github.io/">Main Menu</a>
-    `;
-  }
-} else {
-  showHomePage();
-}
+drawMap().catch(()=>$('info').textContent='The map could not load. Check your internet connection, then open the file in your browser.');
 </script>
 </body>
 </html>
